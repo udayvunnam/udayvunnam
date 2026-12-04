@@ -2,7 +2,7 @@
 
 <h1 align="center">Hey, I'm Uday Vunnam! 🚀</h1>
 <p align="center">
-  <em>Software Engineer & Product Developer</em><br>
+  <em>Software Factories - aligning AI in direction for the products</em><br>
   <code>Typescript</code> • <code>React</code> • <code>Next.js</code> • <code>Node</code> • <code>Go</code> • <code>Postgres</code>
 </p>
 <p align="center">
